@@ -107,7 +107,7 @@
   },
   {
     "title": "Homemade materials",
-    "level": "A2–B1",
+    "level": "A1–B1",
     "type": "DIY materials",
     "tags": ["homemade", "grammar", "übungen", "exercises"],
     "resources": [
@@ -126,6 +126,70 @@
         "path": "files/Homemade/Relativsaetze_Uebungen.pdf",
         "tags": ["relativsätze", "relativsaetze", "relative clauses", "grammar", "übungen", "exercises"],
         "sizeLabel": "94.0 KB"
+      },
+      {
+        "label": "Modalverben",
+        "level": "A1",
+        "type": "DIY materials",
+        "path": "files/Homemade/Modalverben_Aufgaben.pdf",
+        "tags": ["können", "müssen", "modal verbs", "übungen", "exercises"],
+        "sizeLabel": "89.0 KB"
+      },
+      {
+        "label": "Possessivartikel",
+        "level": "A1",
+        "type": "DIY materials",
+        "path": "files/Homemade/Possessivartikel_Aufgaben.pdf",
+        "tags": ["mein", "dein", "possessives", "übungen", "exercises"],
+        "sizeLabel": "99.2 KB"
+      },
+      {
+        "label": "Beruf und Arbeit – Gruppenarbeit",
+        "level": "A1",
+        "type": "DIY materials",
+        "path": "files/Homemade/Beruf_und_Arbeit_Gruppenarbeit_A1.2.pdf",
+        "tags": ["a1.2", "berufe", "sprechen", "group work", "übungen", "exercises"],
+        "sizeLabel": "38.7 KB"
+      },
+      {
+        "label": "Negation und Indefinitpronomen",
+        "level": "A1",
+        "type": "DIY materials",
+        "path": "files/Homemade/Arbeitsblatt_Negation_Indefinitpronomen_A1_A2_20_Uebungen.pdf",
+        "tags": ["a1–a2", "nicht", "kein", "indefinite pronouns", "übungen", "exercises"],
+        "sizeLabel": "65.8 KB"
+      },
+      {
+        "label": "Adjektivkomparation",
+        "level": "A1",
+        "type": "DIY materials",
+        "path": "files/Homemade/Adjektivkomparation_A1_A2_erweitert.pdf",
+        "tags": ["a1–a2", "komparativ", "superlativ", "adjectives", "übungen", "exercises"],
+        "sizeLabel": "92.2 KB"
+      },
+      {
+        "label": "Imperativ",
+        "level": "A2",
+        "type": "DIY materials",
+        "path": "files/Homemade/Imperativ_Aufgaben.pdf",
+        "tags": ["aufforderungen", "imperative", "übungen", "exercises"],
+        "sizeLabel": "45.5 KB"
+      },
+      {
+        "label": "Nominativ, Akkusativ und Dativ",
+        "level": "A2",
+        "type": "DIY materials",
+        "path": "files/Homemade/Arbeitsblatt_Nominativ_Akkusativ_Dativ_erweitert_2_Seiten.pdf",
+        "tags": ["artikel", "kasus", "cases", "übungen", "exercises"],
+        "sizeLabel": "78.3 KB"
+      },
+      {
+        "label": "Relativsätze – Arbeitsblatt A2",
+        "level": "A2",
+        "type": "DIY materials",
+        "path": "files/Homemade/Relativsaetze_A2_Arbeitsblatt_2_Seiten.pdf",
+        "tags": ["relativpronomen", "relativsaetze", "relative clauses", "übungen", "exercises"],
+        "sizeLabel": "70.7 KB"
       }
     ]
   }
